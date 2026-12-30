@@ -1,0 +1,13 @@
+interface:
+  display_name: Shopee 巴西广告只读诊断
+  short_description: 主动查证每款商品的问题，用大白话说明金额、原因和处理顺序
+  default_prompt: 使用 $shopee-br-ads-audit 只读分析我的 Shopee 巴西广告，能查的直接查清楚，用大白话讲问题、金额、证据、先做什么和广告要不要动。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
