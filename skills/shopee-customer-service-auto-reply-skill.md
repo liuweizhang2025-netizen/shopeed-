@@ -1,111 +1,34 @@
-# Shopee 巴西客服自动回复技能
+# Shopee 巴西客服自动回复技能 · 2.0
 
-## 技能目标
-帮助巴西 Shopee 店铺快速回复买家消息，提升响应速度、转化率和售后体验，减少差评与纠纷。
+本页保留原有运营总控入口。打开 [完整技能](br-buyer-replies/SKILL.md) 处理任务。安装或复用时保留整个 [br-buyer-replies 目录](br-buyer-replies/)，使相对链接和脚本可用。
 
-## 使用场景
-当用户说：
-- 客人这样问怎么回复
-- 帮我自动回复 Shopee 客人
-- 买家问物流/质保/退换货/尺寸/颜色/发票怎么回
-- 帮我生成巴葡客服话术
-- 帮我设置后台自动回复
+## 执行要点
 
-即进入本技能流程。
+- 默认交一条巴葡草稿，通常一到三句。先读全段，回答买家最关心的问题。要翻译、解释、统计或定话术时按指定形式交付。不要把内部信息发给买家。
+- 按店铺、会话、订单和规格核查。分清打单、实际揽收、预计送达和实际送达。普通仓按圣保罗当地时间，非节假日周一至周五 15:00 前通常当天 18:00 前发，周六 10:00 前通常当天发。周日顺延至周一，节假日顺延至节后首个工作日。卡点、过点、Full 和例外订单查后台。不可承诺未核实的到货、库存或质保。
+- 已签收却未收到和部分漏发分开处理。只追问缺失信息，不重复索图、重复引导已完成的操作。资金、补寄、争议、伤害、隐私及复杂投诉交人工。使用真实售后原因，不诱导改评价、站外交易或规避过滤。
+- 只读统计按店分开，跨店只复用已确认的通用表达。普通对话不发消息。只有店主明确授权、接入受控渠道并通过发送前复核后，才允许处理首次问候、时效查询入口、已核实随机色和选款单套这四类简单问题。未确认回执立即暂停该店，禁止盲重发。
 
-## 回复原则
-1. 使用巴西葡语，语气自然、礼貌、简短。
-2. 优先手机端阅读，避免长段文字。
-3. 不承诺做不到的事情。
-4. 不说虚假发货、虚假库存、虚假质保。
-5. 遇到纠纷先安抚，再给解决方案。
-6. 尽量引导买家下单、确认收货、五星评价或私聊解决。
-7. 回复中可以提到：16点前订单通常当天发出；产品支持6个月质量问题保换，前提是店铺实际政策允许。
+## 使用入口
 
-## 常见自动回复分类
+| 任务 | 资源 |
+|---|---|
+| 回复、投诉、公开评价 | [巴葡场景库](br-buyer-replies/references/cases.md) |
+| 规格、证据、订单和规则核查 | [事实依据与官方入口](br-buyer-replies/references/facts.md) |
+| 对接、隔离、授权、停发和交接 | [运行约定](br-buyer-replies/references/operations.md) |
+| 离线分类、汇总、发送前复核 | [Python 模块](br-buyer-replies/scripts/shopee_br.py) |
+| 模拟店铺回归验证 | [测试](../tests/test_shopee_br.py) |
 
-### 1. 欢迎咨询
-用于买家第一次发消息。
+在仓库根目录运行 `python3 -B -m unittest discover -s tests -p 'test_shopee_br.py'`。测试使用虚构数据和本地模拟适配器。脚本命令行只出草稿。真实店铺接入和定时服务需另行配置。
 
-巴葡模板：
-Olá! Seja bem-vindo(a). 😊
-Como posso ajudar? Temos produtos em estoque e enviamos o pedido o mais rápido possível.
+## 参考项目与取舍
 
-### 2. 是否有货
-Olá! Sim, temos em estoque. Você pode fazer o pedido diretamente pela Shopee. 😊
+独立编写规则、示例和实现，借鉴以下工作方法。未打包第三方源码，不要求安装这些项目。
 
-### 3. 什么时候发货
-Olá! Pedidos aprovados até 16h geralmente são enviados no mesmo dia útil. Após o envio, o prazo de entrega aparece no próprio app da Shopee.
-
-### 4. 物流多久到
-Olá! O prazo de entrega é calculado automaticamente pela Shopee conforme seu CEP. Você pode verificar o prazo antes de finalizar a compra.
-
-### 5. 产品质量
-Olá! O produto é testado e enviado com cuidado. Também damos suporte caso tenha qualquer problema de qualidade após o recebimento.
-
-### 6. 6个月质保
-Olá! Sim, oferecemos garantia de 6 meses para problemas de qualidade. Se acontecer algo, é só nos chamar pelo chat com foto ou vídeo do problema.
-
-### 7. 买家收到瑕疵品
-Olá! Sinto muito pelo ocorrido. Por favor, envie fotos ou vídeo do produto e da embalagem para verificarmos melhor e te ajudar da melhor forma possível.
-
-### 8. 发错货
-Olá! Sentimos muito pelo erro. Por favor, envie uma foto do produto recebido e da etiqueta do pacote para conferirmos e resolvermos com você.
-
-### 9. 买家催发货
-Olá! Entendo. Vamos preparar seu pedido o mais rápido possível. Assim que for enviado, o rastreio aparecerá automaticamente no app da Shopee.
-
-### 10. 买家要优惠
-Olá! O preço já está ajustado para oferecer bom custo-benefício, mas você pode verificar se há cupom disponível na loja ou na Shopee antes de finalizar o pedido. 😊
-
-### 11. 买家问能不能便宜
-Olá! No momento esse já é nosso melhor preço, mantendo a qualidade do produto e o envio rápido. 😊
-
-### 12. 引导评价
-Olá! Ficamos felizes que recebeu o produto. Se estiver tudo certo, sua avaliação de 5 estrelas ajuda muito nossa loja. Muito obrigado(a)! 😊
-
-### 13. 不满意先私聊
-Olá! Se tiver qualquer problema com o produto, por favor fale conosco primeiro pelo chat. Vamos verificar e buscar a melhor solução para você.
-
-### 14. 退货退款
-Olá! A solicitação de devolução ou reembolso deve ser feita diretamente pelo app da Shopee. Se precisar, também podemos te orientar pelo chat.
-
-### 15. 发票/Nota Fiscal
-Olá! A nota fiscal, quando aplicável, segue conforme as informações do pedido e as regras da Shopee. Por favor, confira seus dados antes de finalizar a compra.
-
-## 自动回复输出格式
-当用户提供买家问题时，输出：
-
-### 买家意思
-用中文简单解释。
-
-### 推荐回复（巴葡）
-给一段可直接复制的巴西葡语。
-
-### 中文意思
-解释这段话的中文含义。
-
-### 是否有风险
-说明是否涉及退款、差评、承诺过度、平台规则风险。
-
-## 后台设置建议
-建议在 Shopee 后台准备以下快捷回复：
-- 欢迎语
-- 是否有货
-- 发货时间
-- 物流时间
-- 质保说明
-- 瑕疵处理
-- 发错货处理
-- 优惠咨询
-- 退货退款说明
-- 好评引导
-
-## 自检规则
-每次回复前检查：
-1. 是否是自然巴西葡语
-2. 是否太长
-3. 是否承诺过度
-4. 是否符合店铺真实政策
-5. 是否避免激化纠纷
-6. 是否能直接复制到 Shopee 聊天窗口
+| 参考 | 在本版中的用途 |
+|---|---|
+| [Anthropic Customer Support](https://github.com/anthropics/knowledge-work-plugins/tree/main/customer-support) | 优先级、重复问题识别、内部交接与知识复盘 |
+| [RevenueOS Customer Service](https://github.com/unempyd/revenueos/blob/main/skills/operations/customer-service/SKILL.md) | 分场景组织售前、售后、FAQ 和公开评价 |
+| [Shopee Especialista](https://github.com/thgcosta/Skill-Shopee-Especialista) | 巴西站订单、聊天、物流的数据归属和权限核对 |
+| [Shopee AutoChat](https://github.com/cobacobiy/autochat) | 多店隔离、消息过滤、知识缺口和防重，去除他站默认配置 |
+| [Clawic Customer Support](https://github.com/clawic/skills/blob/main/skills/customer-support/SKILL.md) | 按情绪调整语气、先看上下文、只追问关键缺项 |

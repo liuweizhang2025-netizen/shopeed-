@@ -1,0 +1,13 @@
+interface:
+  display_name: 巴西买家客服回复
+  short_description: 按店铺、订单和聊天记录整理 Shopee 咨询，用自然巴葡回复并标出需人工处理的售后
+  default_prompt: 用 $br-buyer-replies 根据这段 Shopee 买家对话和订单状态，写一条能直接发送的简短巴葡回复。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
