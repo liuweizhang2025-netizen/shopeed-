@@ -34,3 +34,11 @@ description: "巴西电商买家咨询、聊天截图怎么回、Shopee 巴西�
 - 不承诺未知的库存、保修、送达、补寄、退款、到账或重买更快。没有操作回执就不能说已查询、已联系、已上报或已处理。只按真实原因走订单内售后。不得诱导提前确认收货、改理由、改评价、指定星级或站外收付款。
 - 发送前核对事实、称谓、语气和隐私。公开评价不带订单细节。私聊也不索取密码、验证码、完整证件、银行卡或 PIX。若渠道拦截某词，改用准确的正常表述或人工处理，不用变形拼写绕过。遇到产品可能致伤，先建议停用并交人工，不做诊断。
 - 只把买家需要的内容放进回复。内部风险、店名、编号、判断过程、待办、占位符和中文说明均不得混入。高风险仍可按要求拟稿，实际操作交人工。
+
+## 3.1 老店商品知识与回执复核（2026-12-29）
+
+- K11，Kit de Elásticos Extensores 11 Peças。订单货号与实拍对应黑色圆柱挡块和织带环，巴葡 âncora de porta。用途是将训练弹力绳固定在门框处。仅限同结构且织带完整的款式。使用说明来自同类器材，未取得1688同款原厂说明，不能推断承重、材质或兼容其他型号。安全问题仍交人工，以下为参考草稿：
+  “Essa peça é a âncora de porta. Use uma porta firme, sem vidro, que abra pro lado oposto ao seu. Passe a fita entre a porta e o batente, perto das dobradiças, sem prender na ferragem. O rolinho fica do outro lado e a alça do seu. Feche e tranque a porta. Puxe a alça de leve pra testar. Passe o elástico pela alça até o meio e comece com pouca tensão. Se a fita estiver danificada, a porta se mexer ou a peça escorregar, não use.”
+  核验参考：[Pure Power 第4页](https://media.mercolamarket.com/assets/pdf/product-labels/pure-power-resistance-bands-standard-manual.pdf#page=4) · [Amazon Basics 第4页](https://m.media-amazon.com/images/G/01/AmazonBasics/Tube_Resistance_Bands_Manual_Page_Order._CB502058776_.pdf#page=4)。
+- BW3501 五条装。仅买家主动表达换大套装且已核实发出时，由店主处理。先共情，再解释已在运输中店铺无法直接替换。尊重售后意愿；对方愿意保留才建议先体验再决定是否升级，可与朋友分享。不以试用换取放弃售后，不保证用后可退，不诱导取消。参考 [Shopee BR](https://help.shopee.com.br/portal/4/article/150527)。
+- 回执必须核对同一买家的正文、时间和成功勾。气泡先出现仍可能延迟弹出警告。平台警告不点继续，红色叹号不计成功，结果不明停止交人工，禁止自动重发。
