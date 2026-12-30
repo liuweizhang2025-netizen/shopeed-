@@ -1,7 +1,7 @@
 interface:
-  display_name: Shopee 巴西广告只读诊断
-  short_description: 主动查证每款商品的问题，用大白话说明金额、原因和处理顺序
-  default_prompt: 使用 $shopee-br-ads-audit 只读分析我的 Shopee 巴西广告，能查的直接查清楚，用大白话讲问题、金额、证据、先做什么和广告要不要动。
+  display_name: 虾皮巴西广告诊断（只读）
+  short_description: 一页纯中文，只列待处理的广告链接、问题、依据和解决方案
+  default_prompt: 使用 $shopee-br-ads-audit 只读分析我的 Shopee 巴西广告，先查证，只用一页纯中文表格列出需要处理的广告，中文商品名可点击，写清问题、判断依据和解决方案。禁止更改任何设置。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
