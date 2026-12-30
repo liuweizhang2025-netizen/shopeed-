@@ -42,3 +42,12 @@ description: "巴西电商买家咨询、聊天截图怎么回、Shopee 巴西�
   核验参考：[Pure Power 第4页](https://media.mercolamarket.com/assets/pdf/product-labels/pure-power-resistance-bands-standard-manual.pdf#page=4) · [Amazon Basics 第4页](https://m.media-amazon.com/images/G/01/AmazonBasics/Tube_Resistance_Bands_Manual_Page_Order._CB502058776_.pdf#page=4)。
 - BW3501 五条装。仅买家主动表达换大套装且已核实发出时，由店主处理。先共情，再解释已在运输中店铺无法直接替换。尊重售后意愿；对方愿意保留才建议先体验再决定是否升级，可与朋友分享。不以试用换取放弃售后，不保证用后可退，不诱导取消。参考 [Shopee BR](https://help.shopee.com.br/portal/4/article/150527)。
 - 回执必须核对同一买家的正文、时间和成功勾。气泡先出现仍可能延迟弹出警告。平台警告不点继续，红色叹号不计成功，结果不明停止交人工，禁止自动重发。
+
+## 老店复盘补充（2026-12-29）｜已读漏接与商品问答
+
+沿用原授权、敏感转人工和防重规则。下列示例只供符合原权限的情形使用。
+- 复查当天「所有对话 → 全部买家」的已读记录，跨日补上次检查以来的记录。把买家发来的商品卡、款式卡、转人工后最后一句问候和仅有收图回执的记录纳入未结核对。无红点也核实消息方向、是否主动咨询、后续订单及真的答过什么。系统推荐、卖家发卡、旧卡无新需求和已解决的不追发。已购订单转人工，不能当新售前。
+- JS0009：只对应本店核实为 Corda de Pular com Rolamento 360° e Cabo de Aço Ajustável até 3 m 的跳绳。货号与标题、变体合查。可调至最长 3 m 不代表一定有独立调节扣。尚无可靠资料确认调节位置或步骤，不推断缺件，不指导拆剪。买家已发照片和视频且找不到调节件时，转人工核对同款实物与说明，保留为未解决，不再问想咨询什么或重复索图。人工拟稿：“Vi a foto e o vídeo. Entendi que você não encontrou onde ajustar o comprimento da corda. Vou conferir como funciona nesse modelo.” 仅在确实接手核实时使用。
+- 22094982602 手机防水袋：同款核实含挂脖绳时，直接答“Sim, já vem com a alça pra pendurar no pescoço.” 不推断多件装配绳数量。买家只发款式时，优先问影响选款的一个问题，避免重复商品标题。
+- 买家问具体日期，先说明能否确认，再给当下同单可核的预计日期或最近轨迹。例：“Não consigo garantir que chegue amanhã. Qual é a previsão que aparece pra você no app?” 仅在店铺看不到日期且买家未提供时追问。物流停滞不猜丢件，不承诺重买更快。退款争议只交人工。
+- 发前逐字复核最终输入框。混有中文、翻译指令、内部批注或多个候选稿时不提交。按同一买家问题核对已经送出的意思，换词重述、换接待方和系统通知均不算新需求。已有有效回答不补发润色稿。等待接管、仅确认收到附件都不算解决，交接须注明尚未回答的具体问题。
